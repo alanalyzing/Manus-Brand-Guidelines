@@ -40,11 +40,11 @@ The primary color palette consists of three tones that form the foundation of al
 
 ### Logo Variants
 
+Use the Manus icon and wordmark together by default. Do not add a Meta logo or “from Meta” endorsement. When updating older artwork, replace the entire endorsed logo with the official standalone file; do not crop or redraw it.
+
 | Variant | Description | When to Use |
 |---------|-------------|-------------|
-| Endorsement Inline | Logo + "from Meta" endorsement horizontally | Preferred logo; prioritize whenever possible |
-| Endorsement Stacked | Logo + "from Meta" endorsement vertically | Vertical layouts or limited horizontal space |
-| Primary Logo | Icon + wordmark | General use without endorsement |
+| Primary Logo | Manus icon + wordmark | Default for branded materials |
 | Glyph | Standalone icon symbol | When wordmark space is limited |
 | Icon | Stylized compact mark | Social platforms, app launchers, marketplaces |
 
@@ -53,7 +53,6 @@ The primary color palette consists of three tones that form the foundation of al
 - Use **light version** (White) on dark backgrounds
 - Use **dark version** (Black) on light backgrounds
 - Logo must remain clearly legible against its background
-- For stacked endorsement, center "from Meta" beneath the wordmark
 
 ## Prohibited Practices
 
@@ -122,20 +121,6 @@ MANUS_WHITE_RGB = RGBColor(255, 255, 255)
 
 This skill includes official Manus logo files in the `templates/` directory. Copy the appropriate file to your project as needed.
 
-### Endorsement Inline Lockup (Preferred)
-
-| Background | PNG | SVG |
-|------------|-----|-----|
-| Light | `Manus-Logo-Lockup-Inline-Black.png` | `Manus-Logo-Lockup-Inline-Black.svg` |
-| Dark | `Manus-Logo-Lockup-Inline-White.png` | `Manus-Logo-Lockup-Inline-White.svg` |
-
-### Endorsement Stacked Lockup
-
-| Background | PNG | SVG |
-|------------|-----|-----|
-| Light | `Manus-Logo-Lockup-Stacked-Black.png` | `Manus-Logo-Lockup-Stacked-Black.svg` |
-| Dark | `Manus-Logo-Lockup-Stacked-White.png` | `Manus-Logo-Lockup-Stacked-White.svg` |
-
 ### Primary Logo (Icon + Wordmark)
 
 | Background | PNG | SVG |
@@ -182,4 +167,4 @@ shutil.copy(
 
 ## Additional Resources
 
-Official brand assets and guidelines: https://manus.im/brand
+Source: [Official Manus brand guidelines](https://manus.im/brand) and [downloadable brand kit](https://files.manuscdn.com/assets/image/brand/Manus%20Brand%20Assets.zip), checked December 8, 2026.

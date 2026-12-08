@@ -13,10 +13,10 @@ This skill applies Manus's official brand colors, typography, and logo guideline
 
 ## Brand Assets Included
 
+Use the standalone Manus icon and wordmark as the default logo. For older artwork with a “from Meta” endorsement, replace the entire logo with the appropriate primary logo from `templates/`.
+
 | Asset Type | Variants |
 |------------|----------|
-| Endorsement Inline Lockup | Black, White (PNG & SVG) |
-| Endorsement Stacked Lockup | Black, White (PNG & SVG) |
 | Primary Logo | Black, White (PNG & SVG) |
 | Glyph | Black, White (PNG & SVG) |
 | Icon | PNG & SVG |
